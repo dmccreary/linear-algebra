@@ -1,7 +1,9 @@
 ---
 title: Matrix Rank Visualizer
 description: Interactive 3D visualization showing how matrix rank relates to the column space, with column vectors displayed geometrically
-image: /sims/matrix-rank-visualizer/matrix-rank-visualizer.png
+image: sims/matrix-rank-visualizer/matrix-rank-visualizer.png
+social:
+  cards: false
 ---
 
 # Matrix Rank Visualizer

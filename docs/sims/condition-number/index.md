@@ -1,7 +1,9 @@
 ---
 title: Condition Number Visualizer
 description: Visualize how condition number affects the sensitivity of linear system solutions to perturbations
-image: /sims/condition-number/condition-number.png
+image: sims/condition-number/condition-number.png
+social:
+  cards: false
 ---
 
 # Condition Number and Sensitivity Visualizer

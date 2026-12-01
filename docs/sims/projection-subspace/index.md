@@ -1,7 +1,7 @@
 ---
 title: Projection onto Subspace Visualizer
 description: Visualize projection as finding the closest point in a subspace with orthogonal error vector in 3D.
-image: /sims/projection-subspace/projection-subspace.png
+image: sims/projection-subspace/projection-subspace.png
 og:image: /sims/projection-subspace/projection-subspace.png
 twitter:image: /sims/projection-subspace/projection-subspace.png
 social:

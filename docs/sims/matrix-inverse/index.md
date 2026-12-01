@@ -1,7 +1,7 @@
 ---
 title: Matrix Inverse Explorer
 description: Interactive exploration of 2×2 matrix inversion with real-time computation, verification that AA⁻¹ = I, and visualization of singular matrices.
-image: /sims/matrix-inverse/matrix-inverse.png
+image: sims/matrix-inverse/matrix-inverse.png
 og:image: /sims/matrix-inverse/matrix-inverse.png
 twitter:image: /sims/matrix-inverse/matrix-inverse.png
 quality_score: 90

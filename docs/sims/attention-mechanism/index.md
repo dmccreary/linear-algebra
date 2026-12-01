@@ -1,7 +1,9 @@
 ---
 title: Attention Mechanism Step-by-Step
 description: Interactive visualization showing how transformer attention computes weighted combinations through QKV projections
-image: /sims/attention-mechanism/attention-mechanism.png
+image: sims/attention-mechanism/attention-mechanism.png
+social:
+  cards: false
 ---
 
 # Attention Mechanism Step-by-Step

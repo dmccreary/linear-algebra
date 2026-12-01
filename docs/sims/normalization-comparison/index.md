@@ -1,7 +1,7 @@
 ---
 title: Normalization Comparison
 description: Visual comparison of batch normalization and layer normalization showing which tensor dimensions each technique normalizes.
-image: /sims/normalization-comparison/normalization-comparison.png
+image: sims/normalization-comparison/normalization-comparison.png
 og:image: /sims/normalization-comparison/normalization-comparison.png
 twitter:image: /sims/normalization-comparison/normalization-comparison.png
 social:

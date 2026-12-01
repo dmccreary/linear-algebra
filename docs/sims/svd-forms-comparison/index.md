@@ -1,7 +1,9 @@
 ---
 title: SVD Forms Comparison
 description: Visual comparison of Full, Compact, and Truncated SVD showing matrix dimensions and storage requirements
-image: /sims/svd-forms-comparison/svd-forms-comparison.png
+image: sims/svd-forms-comparison/svd-forms-comparison.png
+social:
+  cards: false
 ---
 
 # SVD Forms Comparison

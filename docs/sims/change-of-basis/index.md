@@ -1,7 +1,7 @@
 ---
 title: Change of Basis Interactive Visualizer
 description: Visualize how the same vector has different coordinate representations in different bases, with transition matrix display.
-image: /sims/change-of-basis/change-of-basis.png
+image: sims/change-of-basis/change-of-basis.png
 og:image: /sims/change-of-basis/change-of-basis.png
 twitter:image: /sims/change-of-basis/change-of-basis.png
 social:

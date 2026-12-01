@@ -1,7 +1,9 @@
 ---
 title: REF vs RREF Comparison
 description: Side-by-side comparison of Row Echelon Form and Reduced Row Echelon Form with highlighted differences
-image: /sims/ref-vs-rref/ref-vs-rref.png
+image: sims/ref-vs-rref/ref-vs-rref.png
+social:
+  cards: false
 ---
 # REF vs RREF Comparison
 

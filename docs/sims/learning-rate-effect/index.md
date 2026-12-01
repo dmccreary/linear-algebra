@@ -1,7 +1,7 @@
 ---
 title: Learning Rate Effect on Convergence
 description: Interactive visualization comparing how different learning rates affect gradient descent optimization, demonstrating convergence, oscillation, and divergence behaviors.
-image: /sims/learning-rate-effect/learning-rate-effect.png
+image: sims/learning-rate-effect/learning-rate-effect.png
 og:image: /sims/learning-rate-effect/learning-rate-effect.png
 twitter:image: /sims/learning-rate-effect/learning-rate-effect.png
 quality_score: 85

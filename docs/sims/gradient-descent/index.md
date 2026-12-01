@@ -1,7 +1,9 @@
 ---
 title: Gradient Descent Interactive Visualizer
 description: Visualize how gradient descent navigates loss surfaces and how learning rate affects convergence
-image: /sims/gradient-descent/gradient-descent.png
+image: sims/gradient-descent/gradient-descent.png
+social:
+  cards: false
 ---
 
 # Gradient Descent Interactive Visualizer

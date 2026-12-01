@@ -1,7 +1,9 @@
 ---
 title: Cosine vs Euclidean Similarity
 description: Interactive comparison of cosine similarity and Euclidean distance showing when each metric is appropriate
-image: /sims/cosine-euclidean-similarity/cosine-euclidean-similarity.png
+image: sims/cosine-euclidean-similarity/cosine-euclidean-similarity.png
+social:
+  cards: false
 ---
 
 # Cosine vs Euclidean Similarity

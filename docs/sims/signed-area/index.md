@@ -1,7 +1,7 @@
 ---
 title: Signed Area Interactive Visualizer
 description: Visualize the signed area of a parallelogram formed by two vectors, showing how orientation affects the sign of the determinant.
-image: /sims/signed-area/signed-area.png
+image: sims/signed-area/signed-area.png
 og:image: /sims/signed-area/signed-area.png
 twitter:image: /sims/signed-area/signed-area.png
 social:

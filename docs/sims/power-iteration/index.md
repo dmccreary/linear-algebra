@@ -1,7 +1,7 @@
 ---
 title: Power Iteration Algorithm
 description: Visualization of the power iteration method for finding the dominant eigenvalue and eigenvector through repeated matrix-vector multiplication.
-image: /sims/power-iteration/power-iteration.png
+image: sims/power-iteration/power-iteration.png
 og:image: /sims/power-iteration/power-iteration.png
 twitter:image: /sims/power-iteration/power-iteration.png
 social:

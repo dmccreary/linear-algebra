@@ -1,7 +1,7 @@
 ---
 title: Symmetric Matrix
 description: Interactive visualization demonstrating symmetric matrices where A[i,j] = A[j,i], with adjustable size from 2×2 to 10×10.
-image: /sims/symmetric-matrix/symmetric-matrix.png
+image: sims/symmetric-matrix/symmetric-matrix.png
 og:image: /sims/symmetric-matrix/symmetric-matrix.png
 twitter:image: /sims/symmetric-matrix/symmetric-matrix.png
 quality_score: 95

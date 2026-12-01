@@ -1,7 +1,9 @@
 ---
 title: Convolution Visualizer
 description: Step-by-step visualization of how convolution applies a kernel to an image
-image: /sims/convolution-visualizer/convolution-visualizer.png
+image: sims/convolution-visualizer/convolution-visualizer.png
+social:
+  cards: false
 quality_score: 90
 ---
 # Convolution Visualizer

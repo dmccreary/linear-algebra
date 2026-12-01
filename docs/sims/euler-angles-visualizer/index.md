@@ -1,7 +1,9 @@
 ---
 title: Euler Angles Visualizer
 description: Interactive demonstration of how Euler angles compose to form 3D rotations
-image: /sims/euler-angles-visualizer/euler-angles-visualizer.png
+image: sims/euler-angles-visualizer/euler-angles-visualizer.png
+social:
+  cards: false
 quality_score: 85
 ---
 # Euler Angles Visualizer

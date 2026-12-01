@@ -1,7 +1,7 @@
 ---
 title: Block Matrix Partitioning
 description: Interactive visualization of matrix partitioning into blocks with draggable partition lines showing how large matrices can be decomposed into submatrices.
-image: /sims/block-matrix/block-matrix.png
+image: sims/block-matrix/block-matrix.png
 og:image: /sims/block-matrix/block-matrix.png
 twitter:image: /sims/block-matrix/block-matrix.png
 quality_score: 85

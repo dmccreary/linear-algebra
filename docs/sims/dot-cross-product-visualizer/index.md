@@ -1,7 +1,7 @@
 ---
 title: Dot Product and Cross Product Visualizer
 description: Interactive visualization comparing dot product (projection and angle) with cross product (perpendicular vector and parallelogram area).
-image: /sims/dot-cross-product-visualizer/dot-cross-product-visualizer.png
+image: sims/dot-cross-product-visualizer/dot-cross-product-visualizer.png
 og:image: /sims/dot-cross-product-visualizer/dot-cross-product-visualizer.png
 twitter:image: /sims/dot-cross-product-visualizer/dot-cross-product-visualizer.png
 quality_score: 85

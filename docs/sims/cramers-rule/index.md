@@ -1,7 +1,7 @@
 ---
 title: Cramer's Rule Interactive Solver
 description: Step-by-step visualization of solving systems of equations using Cramer's Rule with determinants.
-image: /sims/cramers-rule/cramers-rule.png
+image: sims/cramers-rule/cramers-rule.png
 og:image: /sims/cramers-rule/cramers-rule.png
 twitter:image: /sims/cramers-rule/cramers-rule.png
 social:

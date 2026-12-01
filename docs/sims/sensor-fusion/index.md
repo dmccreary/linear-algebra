@@ -1,7 +1,9 @@
 ---
 title: Sensor Fusion Visualizer
 description: Interactive demonstration of GPS and IMU sensor fusion showing how combining sensors improves state estimation
-image: /sims/sensor-fusion/sensor-fusion.png
+image: sims/sensor-fusion/sensor-fusion.png
+social:
+  cards: false
 quality_score: 90
 ---
 

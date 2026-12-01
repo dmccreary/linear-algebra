@@ -1,7 +1,7 @@
 ---
 title: Four Fundamental Subspaces Visualizer
 description: Visualize the four fundamental subspaces of a matrix and their orthogonal relationships, demonstrating the Fundamental Theorem of Linear Algebra.
-image: /sims/four-subspaces/four-subspaces.png
+image: sims/four-subspaces/four-subspaces.png
 og:image: /sims/four-subspaces/four-subspaces.png
 twitter:image: /sims/four-subspaces/four-subspaces.png
 social:

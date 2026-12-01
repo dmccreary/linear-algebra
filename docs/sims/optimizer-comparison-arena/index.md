@@ -1,7 +1,9 @@
 ---
 title: Optimizer Comparison Arena
 description: Race SGD, Momentum, RMSprop, and Adam on various loss landscapes
-image: /sims/optimizer-comparison-arena/optimizer-comparison-arena.png
+image: sims/optimizer-comparison-arena/optimizer-comparison-arena.png
+social:
+  cards: false
 ---
 
 # Optimizer Comparison Arena

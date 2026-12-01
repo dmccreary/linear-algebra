@@ -1,7 +1,9 @@
 ---
 title: Trajectory Optimization Visualizer
 description: Interactive trajectory optimization with smoothness, velocity, and obstacle constraints
-image: /sims/trajectory-optimization/trajectory-optimization.png
+image: sims/trajectory-optimization/trajectory-optimization.png
+social:
+  cards: false
 quality_score: 90
 ---
 

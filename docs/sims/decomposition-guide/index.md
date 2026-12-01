@@ -1,7 +1,9 @@
 ---
 title: Matrix Decomposition Selection Guide
 description: Interactive decision tree for choosing the right matrix decomposition based on your problem
-image: /sims/decomposition-guide/decomposition-guide.png
+image: sims/decomposition-guide/decomposition-guide.png
+social:
+  cards: false
 ---
 
 # Matrix Decomposition Selection Guide

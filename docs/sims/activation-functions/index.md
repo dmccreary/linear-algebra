@@ -1,7 +1,7 @@
 ---
 title: Activation Functions
 description: Interactive comparison of neural network activation functions including ReLU, Sigmoid, Tanh, and their derivatives.
-image: /sims/activation-functions/activation-functions.png
+image: sims/activation-functions/activation-functions.png
 og:image: /sims/activation-functions/activation-functions.png
 twitter:image: /sims/activation-functions/activation-functions.png
 social:

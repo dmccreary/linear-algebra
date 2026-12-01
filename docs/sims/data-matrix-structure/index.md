@@ -1,7 +1,7 @@
 ---
 title: Data Matrix Structure Visualizer
 description: Interactive visualization showing the structure of data matrices with rows as samples and columns as features, including heat map coloring and click-to-highlight functionality.
-image: /sims/data-matrix-structure/data-matrix-structure.png
+image: sims/data-matrix-structure/data-matrix-structure.png
 og:image: /sims/data-matrix-structure/data-matrix-structure.png
 twitter:image: /sims/data-matrix-structure/data-matrix-structure.png
 quality_score: 85

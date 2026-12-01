@@ -1,7 +1,9 @@
 ---
 title: Edge Detection Visualizer
 description: Interactive visualization of Sobel operators showing Gx, Gy gradients and edge magnitude
-image: /sims/edge-detection-visualizer/edge-detection-visualizer.png
+image: sims/edge-detection-visualizer/edge-detection-visualizer.png
+social:
+  cards: false
 quality_score: 90
 ---
 # Edge Detection Visualizer

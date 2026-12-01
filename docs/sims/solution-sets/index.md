@@ -1,7 +1,9 @@
 ---
 title: Solution Set Visualizer
 description: Explore how different systems produce unique solutions, infinite solutions (lines/planes), or no solution
-image: /sims/solution-sets/solution-sets.png
+image: sims/solution-sets/solution-sets.png
+social:
+  cards: false
 ---
 # Solution Set Visualizer
 

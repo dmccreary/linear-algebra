@@ -1,7 +1,9 @@
 ---
 title: LIDAR Point Cloud Visualizer
 description: Interactive 3D visualization of LIDAR point cloud data with ground segmentation and object clustering
-image: /sims/lidar-point-cloud/lidar-point-cloud.png
+image: sims/lidar-point-cloud/lidar-point-cloud.png
+social:
+  cards: false
 quality_score: 85
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Matrix Power Calculator
 description: Demonstrates how diagonalization simplifies computing matrix powers using the eigenvalue decomposition A^k = PD^kP⁻¹.
-image: /sims/matrix-power-calculator/matrix-power-calculator.png
+image: sims/matrix-power-calculator/matrix-power-calculator.png
 og:image: /sims/matrix-power-calculator/matrix-power-calculator.png
 twitter:image: /sims/matrix-power-calculator/matrix-power-calculator.png
 social:

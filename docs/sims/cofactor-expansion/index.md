@@ -1,7 +1,7 @@
 ---
 title: Cofactor Expansion Interactive Visualizer
 description: Step-by-step animation showing cofactor expansion for computing determinants of any size matrix.
-image: /sims/cofactor-expansion/cofactor-expansion.png
+image: sims/cofactor-expansion/cofactor-expansion.png
 og:image: /sims/cofactor-expansion/cofactor-expansion.png
 twitter:image: /sims/cofactor-expansion/cofactor-expansion.png
 social:

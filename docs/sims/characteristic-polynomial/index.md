@@ -1,7 +1,7 @@
 ---
 title: Characteristic Polynomial Explorer
 description: Interactive computation of characteristic polynomials and eigenvalues for 2×2 and 3×3 matrices with graphical visualization.
-image: /sims/characteristic-polynomial/characteristic-polynomial.png
+image: sims/characteristic-polynomial/characteristic-polynomial.png
 og:image: /sims/characteristic-polynomial/characteristic-polynomial.png
 twitter:image: /sims/characteristic-polynomial/characteristic-polynomial.png
 social:

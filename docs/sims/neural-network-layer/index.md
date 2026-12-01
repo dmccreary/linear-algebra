@@ -1,7 +1,7 @@
 ---
 title: Neural Network Layer
 description: Interactive visualization of a neural network layer showing how matrix-vector multiplication implements the forward pass with various activation functions.
-image: /sims/neural-network-layer/neural-network-layer.png
+image: sims/neural-network-layer/neural-network-layer.png
 og:image: /sims/neural-network-layer/neural-network-layer.png
 twitter:image: /sims/neural-network-layer/neural-network-layer.png
 quality_score: 90

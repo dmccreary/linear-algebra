@@ -1,7 +1,9 @@
 ---
 title: LoRA Low-Rank Adaptation Visualizer
 description: Interactive visualization of LoRA showing how low-rank matrices enable parameter-efficient fine-tuning of large models
-image: /sims/lora-visualizer/lora-visualizer.png
+image: sims/lora-visualizer/lora-visualizer.png
+social:
+  cards: false
 ---
 
 # LoRA Low-Rank Adaptation Visualizer

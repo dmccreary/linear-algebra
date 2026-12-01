@@ -1,7 +1,7 @@
 ---
 title: Neural Network Architecture
 description: Interactive visualization of neural network architecture showing layers, neurons, weight matrices, and parameter counts.
-image: /sims/neural-network-architecture/neural-network-architecture.png
+image: sims/neural-network-architecture/neural-network-architecture.png
 og:image: /sims/neural-network-architecture/neural-network-architecture.png
 twitter:image: /sims/neural-network-architecture/neural-network-architecture.png
 social:

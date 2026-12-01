@@ -1,7 +1,9 @@
 ---
 title: Path Planning Visualizer
 description: Interactive comparison of path planning algorithms including A*, Dijkstra, and RRT
-image: /sims/path-planning/path-planning.png
+image: sims/path-planning/path-planning.png
+social:
+  cards: false
 quality_score: 90
 ---
 

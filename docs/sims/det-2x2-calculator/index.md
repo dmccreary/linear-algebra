@@ -1,7 +1,7 @@
 ---
 title: 2×2 Determinant Calculator
 description: Interactive calculator for computing 2×2 determinants with step-by-step visualization and geometric interpretation.
-image: /sims/det-2x2-calculator/det-2x2-calculator.png
+image: sims/det-2x2-calculator/det-2x2-calculator.png
 og:image: /sims/det-2x2-calculator/det-2x2-calculator.png
 twitter:image: /sims/det-2x2-calculator/det-2x2-calculator.png
 social:

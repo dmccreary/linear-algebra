@@ -1,7 +1,9 @@
 ---
 title: Homography Transformation Demo
 description: Interactive demonstration of perspective transformations using homography matrices
-image: /sims/homography-demo/homography-demo.png
+image: sims/homography-demo/homography-demo.png
+social:
+  cards: false
 quality_score: 90
 ---
 # Homography Transformation Demo

@@ -1,7 +1,7 @@
 ---
 title: Forward Propagation
 description: Step-by-step visualization of forward propagation through a neural network showing matrix operations at each layer.
-image: /sims/forward-propagation/forward-propagation.png
+image: sims/forward-propagation/forward-propagation.png
 og:image: /sims/forward-propagation/forward-propagation.png
 twitter:image: /sims/forward-propagation/forward-propagation.png
 social:

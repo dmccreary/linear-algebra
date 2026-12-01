@@ -1,7 +1,7 @@
 ---
 title: Linear Combination Explorer
 description: Interactive visualization of linear combinations with adjustable coefficients, target challenges, and span visualization.
-image: /sims/linear-combination-explorer/linear-combination-explorer.png
+image: sims/linear-combination-explorer/linear-combination-explorer.png
 og:image: /sims/linear-combination-explorer/linear-combination-explorer.png
 twitter:image: /sims/linear-combination-explorer/linear-combination-explorer.png
 quality_score: 85

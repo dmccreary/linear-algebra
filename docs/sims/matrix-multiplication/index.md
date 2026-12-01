@@ -1,7 +1,7 @@
 ---
 title: Matrix Multiplication Visualizer
 description: Step-by-step visualization of matrix multiplication showing row-by-column dot product calculations with animation and highlighting.
-image: /sims/matrix-multiplication/matrix-multiplication.png
+image: sims/matrix-multiplication/matrix-multiplication.png
 og:image: /sims/matrix-multiplication/matrix-multiplication.png
 twitter:image: /sims/matrix-multiplication/matrix-multiplication.png
 quality_score: 90

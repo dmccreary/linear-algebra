@@ -1,7 +1,9 @@
 ---
 title: SVD Compression Visualizer
 description: Interactive demonstration of image compression using truncated Singular Value Decomposition
-image: /sims/svd-compression-visualizer/svd-compression-visualizer.png
+image: sims/svd-compression-visualizer/svd-compression-visualizer.png
+social:
+  cards: false
 quality_score: 90
 ---
 # SVD Compression Visualizer

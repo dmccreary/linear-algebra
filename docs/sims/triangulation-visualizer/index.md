@@ -1,7 +1,9 @@
 ---
 title: Triangulation Visualizer
 description: Interactive demonstration of 3D point recovery from stereo correspondences
-image: /sims/triangulation-visualizer/triangulation-visualizer.png
+image: sims/triangulation-visualizer/triangulation-visualizer.png
+social:
+  cards: false
 quality_score: 88
 ---
 # Triangulation Visualizer

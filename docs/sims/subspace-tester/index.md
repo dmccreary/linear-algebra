@@ -1,7 +1,7 @@
 ---
 title: Subspace Tester
 description: Interactive visualization to test whether sets are subspaces by checking closure under linear combinations.
-image: /sims/subspace-tester/subspace-tester.png
+image: sims/subspace-tester/subspace-tester.png
 og:image: /sims/subspace-tester/subspace-tester.png
 twitter:image: /sims/subspace-tester/subspace-tester.png
 quality_score: 85

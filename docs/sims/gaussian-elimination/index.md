@@ -1,7 +1,9 @@
 ---
 title: Gaussian Elimination Visualizer
 description: Step-by-step animated guide through the Gaussian elimination algorithm with explanations
-image: /sims/gaussian-elimination/gaussian-elimination.png
+image: sims/gaussian-elimination/gaussian-elimination.png
+social:
+  cards: false
 ---
 # Gaussian Elimination Visualizer
 

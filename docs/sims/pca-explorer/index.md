@@ -1,7 +1,9 @@
 ---
 title: PCA Step-by-Step Visualizer
 description: Understand Principal Component Analysis by visualizing each step from raw data to projected low-dimensional representation
-image: /sims/pca-explorer/pca-explorer.png
+image: sims/pca-explorer/pca-explorer.png
+social:
+  cards: false
 ---
 
 # PCA Step-by-Step Visualizer

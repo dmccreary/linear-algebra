@@ -1,7 +1,9 @@
 ---
 title: Row Operations Practice
 description: Interactive practice tool for applying elementary row operations on augmented matrices
-image: /sims/row-operations/row-operations.png
+image: sims/row-operations/row-operations.png
+social:
+  cards: false
 ---
 # Row Operations Practice
 

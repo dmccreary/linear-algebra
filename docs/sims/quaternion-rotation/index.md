@@ -1,7 +1,9 @@
 ---
 title: Quaternion Rotation Visualizer
 description: Interactive demonstration of quaternion rotation representation and operations
-image: /sims/quaternion-rotation/quaternion-rotation.png
+image: sims/quaternion-rotation/quaternion-rotation.png
+social:
+  cards: false
 quality_score: 88
 ---
 # Quaternion Rotation Visualizer

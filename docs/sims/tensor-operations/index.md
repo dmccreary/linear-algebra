@@ -1,7 +1,7 @@
 ---
 title: Tensor Operations
 description: Interactive visualization of common tensor operations including reshape, transpose, flatten, squeeze, and unsqueeze.
-image: /sims/tensor-operations/tensor-operations.png
+image: sims/tensor-operations/tensor-operations.png
 og:image: /sims/tensor-operations/tensor-operations.png
 twitter:image: /sims/tensor-operations/tensor-operations.png
 social:

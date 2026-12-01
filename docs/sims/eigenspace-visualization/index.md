@@ -1,7 +1,7 @@
 ---
 title: Eigenspace Visualization
 description: Interactive 2D visualization of eigenspaces showing eigenvectors, eigenvalues, and how matrices transform vectors along eigenspace directions.
-image: /sims/eigenspace-visualization/eigenspace-visualization.png
+image: sims/eigenspace-visualization/eigenspace-visualization.png
 og:image: /sims/eigenspace-visualization/eigenspace-visualization.png
 twitter:image: /sims/eigenspace-visualization/eigenspace-visualization.png
 social:

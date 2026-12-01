@@ -1,7 +1,7 @@
 ---
 title: Rule of Sarrus Interactive Visualizer
 description: Step-by-step animation showing how to compute 3×3 determinants using the Rule of Sarrus.
-image: /sims/sarrus-rule/sarrus-rule.png
+image: sims/sarrus-rule/sarrus-rule.png
 og:image: /sims/sarrus-rule/sarrus-rule.png
 twitter:image: /sims/sarrus-rule/sarrus-rule.png
 social:

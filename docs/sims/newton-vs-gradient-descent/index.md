@@ -1,7 +1,9 @@
 ---
 title: Newton vs Gradient Descent
 description: Interactive comparison of gradient descent and Newton's method convergence on ill-conditioned problems
-image: /sims/newton-vs-gradient-descent/newton-vs-gradient-descent.png
+image: sims/newton-vs-gradient-descent/newton-vs-gradient-descent.png
+social:
+  cards: false
 ---
 
 # Newton vs Gradient Descent Comparison

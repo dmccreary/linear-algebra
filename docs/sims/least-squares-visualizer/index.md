@@ -1,7 +1,9 @@
 ---
 title: Least Squares Problem Visualizer
 description: Interactive visualization of least squares as projection showing the geometric relationship between b, Ax-hat, and the error vector
-image: /sims/least-squares-visualizer/least-squares-visualizer.png
+image: sims/least-squares-visualizer/least-squares-visualizer.png
+social:
+  cards: false
 ---
 
 # Least Squares Problem Visualizer

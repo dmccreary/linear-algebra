@@ -1,7 +1,9 @@
 ---
 title: Linear Regression Interactive Visualizer
 description: Interactive visualization of linear regression showing how the best-fit line minimizes squared errors with a loss surface heatmap
-image: /sims/linear-regression/linear-regression.png
+image: sims/linear-regression/linear-regression.png
+social:
+  cards: false
 ---
 
 # Linear Regression Interactive Visualizer

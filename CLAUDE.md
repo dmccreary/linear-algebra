@@ -14,11 +14,14 @@ This is an **intelligent textbook** for Applied Linear Algebra for AI and Machin
 # Serve locally with live reload
 mkdocs serve
 
-# Build static site
-mkdocs build
+# Build static site (authoritative check)
+mkdocs build --strict
 
-# Deploy to GitHub Pages
-mkdocs gh-deploy
+# Also builds with Zensical, from a separate `zensical` conda env
+zensical build
+
+# Deploy: automatic via GitHub Actions (.github/workflows/docs.yml) on push
+# to main. Do not run `mkdocs gh-deploy` -- it is no longer used.
 ```
 
 ## Architecture

@@ -1,7 +1,9 @@
 ---
 title: Positive Definiteness Visualizer
 description: Interactive 3D visualization of quadratic forms showing how eigenvalue signs determine positive definiteness
-image: /sims/positive-definiteness/positive-definiteness.png
+image: sims/positive-definiteness/positive-definiteness.png
+social:
+  cards: false
 ---
 
 # Positive Definiteness Visualizer

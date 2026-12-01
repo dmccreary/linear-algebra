@@ -1,7 +1,9 @@
 ---
 title: Filter Effects Gallery
 description: Side-by-side comparison of different image filters showing blur, sharpen, and edge detection effects
-image: /sims/filter-effects-gallery/filter-effects-gallery.png
+image: sims/filter-effects-gallery/filter-effects-gallery.png
+social:
+  cards: false
 quality_score: 90
 ---
 # Filter Effects Gallery

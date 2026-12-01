@@ -1,7 +1,7 @@
 ---
 title: Backpropagation
 description: Step-by-step visualization of backpropagation showing how gradients flow backward through a neural network.
-image: /sims/backpropagation/backpropagation.png
+image: sims/backpropagation/backpropagation.png
 og:image: /sims/backpropagation/backpropagation.png
 twitter:image: /sims/backpropagation/backpropagation.png
 social:

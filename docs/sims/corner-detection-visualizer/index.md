@@ -1,7 +1,9 @@
 ---
 title: Corner Detection Visualizer
 description: Interactive Harris corner detection showing structure tensor eigenvalue analysis
-image: /sims/corner-detection-visualizer/corner-detection-visualizer.png
+image: sims/corner-detection-visualizer/corner-detection-visualizer.png
+social:
+  cards: false
 quality_score: 90
 ---
 # Corner Detection Visualizer

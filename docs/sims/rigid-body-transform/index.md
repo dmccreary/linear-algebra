@@ -1,7 +1,9 @@
 ---
 title: Rigid Body Transform Chain
 description: Interactive visualization of rigid body transform composition in a robot arm kinematic chain
-image: /sims/rigid-body-transform/rigid-body-transform.png
+image: sims/rigid-body-transform/rigid-body-transform.png
+social:
+  cards: false
 quality_score: 88
 ---
 # Rigid Body Transform Chain

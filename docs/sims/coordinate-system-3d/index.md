@@ -1,7 +1,9 @@
 ---
 title: 3D Coordinate System Visualizer
 description: Interactive demonstration of different 3D coordinate system conventions and handedness
-image: /sims/coordinate-system-3d/coordinate-system-3d.png
+image: sims/coordinate-system-3d/coordinate-system-3d.png
+social:
+  cards: false
 quality_score: 85
 ---
 # 3D Coordinate System Visualizer

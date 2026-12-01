@@ -1,7 +1,7 @@
 ---
 title: Row and Column Vectors
 description: Interactive visualization comparing row vectors (horizontal, 1×n) and column vectors (vertical, m×1) to help students understand how orientation affects matrix operations.
-image: /sims/row-column-vectors/row-column-vectors.png
+image: sims/row-column-vectors/row-column-vectors.png
 og:image: /sims/row-column-vectors/row-column-vectors.png
 twitter:image: /sims/row-column-vectors/row-column-vectors.png
 quality_score: 85

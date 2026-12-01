@@ -1,7 +1,7 @@
 ---
 title: Complex Eigenvalue Visualizer
 description: Visualize how complex eigenvalues λ = a + bi correspond to rotation-scaling transformations in 2D.
-image: /sims/complex-eigenvalue/complex-eigenvalue.png
+image: sims/complex-eigenvalue/complex-eigenvalue.png
 og:image: /sims/complex-eigenvalue/complex-eigenvalue.png
 twitter:image: /sims/complex-eigenvalue/complex-eigenvalue.png
 social:

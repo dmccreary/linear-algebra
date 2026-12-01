@@ -1,7 +1,7 @@
 ---
 title: Diagonalization Process Workflow
 description: Interactive flowchart guiding through the step-by-step process of diagonalizing a matrix with decision points.
-image: /sims/diagonalization-workflow/diagonalization-workflow.png
+image: sims/diagonalization-workflow/diagonalization-workflow.png
 og:image: /sims/diagonalization-workflow/diagonalization-workflow.png
 twitter:image: /sims/diagonalization-workflow/diagonalization-workflow.png
 social:

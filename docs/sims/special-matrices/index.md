@@ -1,7 +1,7 @@
 ---
 title: Special Matrix Types Gallery
 description: Visual gallery of special matrix types including identity, diagonal, upper triangular, and lower triangular matrices with interactive size control.
-image: /sims/special-matrices/special-matrices.png
+image: sims/special-matrices/special-matrices.png
 og:image: /sims/special-matrices/special-matrices.png
 twitter:image: /sims/special-matrices/special-matrices.png
 quality_score: 85

@@ -1,7 +1,9 @@
 ---
 title: RGB Channel Decomposition
 description: Interactive visualization showing how RGB color channels combine to form color images
-image: /sims/rgb-channel-decomposition/rgb-channel-decomposition.png
+image: sims/rgb-channel-decomposition/rgb-channel-decomposition.png
+social:
+  cards: false
 quality_score: 90
 ---
 # RGB Channel Decomposition

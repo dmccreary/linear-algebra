@@ -1,7 +1,9 @@
 ---
 title: Orthonormal Basis Coordinate Finder
 description: Interactive visualization demonstrating how orthonormal bases simplify coordinate finding through inner products
-image: /sims/orthonormal-basis-finder/orthonormal-basis-finder.png
+image: sims/orthonormal-basis-finder/orthonormal-basis-finder.png
+social:
+  cards: false
 ---
 
 # Orthonormal Basis Coordinate Finder

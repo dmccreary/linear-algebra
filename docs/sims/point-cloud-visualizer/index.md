@@ -1,7 +1,9 @@
 ---
 title: Point Cloud Visualizer
 description: Interactive exploration of point cloud data and common processing operations
-image: /sims/point-cloud-visualizer/point-cloud-visualizer.png
+image: sims/point-cloud-visualizer/point-cloud-visualizer.png
+social:
+  cards: false
 quality_score: 88
 ---
 # Point Cloud Visualizer

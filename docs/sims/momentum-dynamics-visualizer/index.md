@@ -1,7 +1,9 @@
 ---
 title: Momentum Dynamics Visualizer
 description: Interactive comparison of SGD, Momentum, and Nesterov optimization showing velocity accumulation
-image: /sims/momentum-dynamics-visualizer/momentum-dynamics-visualizer.png
+image: sims/momentum-dynamics-visualizer/momentum-dynamics-visualizer.png
+social:
+  cards: false
 ---
 
 # Momentum Dynamics Visualizer

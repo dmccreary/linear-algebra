@@ -1,7 +1,9 @@
 ---
 title: LU Decomposition Algorithm Visualizer
 description: Step-by-step visualization of LU decomposition showing how Gaussian elimination produces L and U matrices
-image: /sims/lu-decomposition/lu-decomposition.png
+image: sims/lu-decomposition/lu-decomposition.png
+social:
+  cards: false
 ---
 
 # LU Decomposition Algorithm Visualizer

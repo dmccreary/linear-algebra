@@ -1,7 +1,9 @@
 ---
 title: Object Tracking Visualizer
 description: Interactive multi-object tracking demonstration showing prediction, detection, and data association
-image: /sims/object-tracking/object-tracking.png
+image: sims/object-tracking/object-tracking.png
+social:
+  cards: false
 quality_score: 90
 ---
 

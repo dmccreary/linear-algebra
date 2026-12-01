@@ -1,7 +1,7 @@
 ---
 title: Norm Comparison Visualizer
 description: Interactive visualization comparing L1 (Manhattan), L2 (Euclidean), and L-infinity (Maximum) norms through their unit shapes and distance measurements.
-image: /sims/norm-comparison-visualizer/norm-comparison-visualizer.png
+image: sims/norm-comparison-visualizer/norm-comparison-visualizer.png
 og:image: /sims/norm-comparison-visualizer/norm-comparison-visualizer.png
 twitter:image: /sims/norm-comparison-visualizer/norm-comparison-visualizer.png
 quality_score: 85

@@ -1,3 +1,9 @@
+---
+image: img/cover.png
+social:
+  cards: false
+---
+
 # Linear Algebra
 
 ![Image Cover](./img/cover.jpg)

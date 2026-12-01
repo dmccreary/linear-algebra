@@ -1,7 +1,9 @@
 ---
 title: Epipolar Geometry Visualizer
 description: Interactive demonstration of epipolar constraints in stereo vision
-image: /sims/epipolar-geometry/epipolar-geometry.png
+image: sims/epipolar-geometry/epipolar-geometry.png
+social:
+  cards: false
 quality_score: 88
 ---
 # Epipolar Geometry Visualizer

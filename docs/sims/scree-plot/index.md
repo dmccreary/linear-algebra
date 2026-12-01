@@ -1,7 +1,9 @@
 ---
 title: Scree Plot and Component Selection
 description: Learn to use scree plots and cumulative variance to select the optimal number of principal components in PCA
-image: /sims/scree-plot/scree-plot.png
+image: sims/scree-plot/scree-plot.png
+social:
+  cards: false
 ---
 
 # Scree Plot and Component Selection

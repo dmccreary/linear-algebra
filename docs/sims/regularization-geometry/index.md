@@ -1,7 +1,7 @@
 ---
 title: Regularization Geometry Visualizer
 description: Interactive visualization showing how L1 and L2 regularization constrain model weights geometrically, and why L1 regularization produces sparse solutions.
-image: /sims/regularization-geometry/regularization-geometry.png
+image: sims/regularization-geometry/regularization-geometry.png
 og:image: /sims/regularization-geometry/regularization-geometry.png
 twitter:image: /sims/regularization-geometry/regularization-geometry.png
 quality_score: 85

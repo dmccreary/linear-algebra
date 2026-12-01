@@ -1,7 +1,9 @@
 ---
 title: Gram-Schmidt Process Visualizer
 description: Step-by-step 3D visualization of Gram-Schmidt orthonormalization showing projections and the construction of orthonormal vectors
-image: /sims/gram-schmidt/gram-schmidt.png
+image: sims/gram-schmidt/gram-schmidt.png
+social:
+  cards: false
 ---
 
 # Gram-Schmidt Process Visualizer

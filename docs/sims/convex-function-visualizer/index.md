@@ -1,7 +1,9 @@
 ---
 title: Convex Function Visualizer
 description: Interactive visualization demonstrating the geometric definition of convexity through the chord condition
-image: /sims/convex-function-visualizer/convex-function-visualizer.png
+image: sims/convex-function-visualizer/convex-function-visualizer.png
+social:
+  cards: false
 ---
 
 # Convex Function Visualizer

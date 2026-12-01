@@ -1,7 +1,7 @@
 ---
 title: Vector Space Axiom Explorer
 description: Interactive infographic for exploring the ten vector space axioms with hover definitions and concrete examples.
-image: /sims/vector-space-axiom-explorer/vector-space-axiom-explorer.png
+image: sims/vector-space-axiom-explorer/vector-space-axiom-explorer.png
 og:image: /sims/vector-space-axiom-explorer/vector-space-axiom-explorer.png
 twitter:image: /sims/vector-space-axiom-explorer/vector-space-axiom-explorer.png
 quality_score: 85

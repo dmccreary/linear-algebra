@@ -1,7 +1,7 @@
 ---
 title: Basis and Coordinate System Visualizer
 description: Side-by-side comparison of standard and custom basis coordinate systems showing how the same vector has different coordinate representations.
-image: /sims/basis-coordinate-visualizer/basis-coordinate-visualizer.png
+image: sims/basis-coordinate-visualizer/basis-coordinate-visualizer.png
 og:image: /sims/basis-coordinate-visualizer/basis-coordinate-visualizer.png
 twitter:image: /sims/basis-coordinate-visualizer/basis-coordinate-visualizer.png
 quality_score: 85

@@ -1,7 +1,9 @@
 ---
 title: Pseudoinverse Solver MicroSim
 description: Interactive visualization of the Moore-Penrose pseudoinverse for solving least squares problems
-image: /sims/pseudoinverse-solver/pseudoinverse-solver.png
+image: sims/pseudoinverse-solver/pseudoinverse-solver.png
+social:
+  cards: false
 ---
 
 # Pseudoinverse Solver MicroSim

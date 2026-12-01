@@ -1,7 +1,7 @@
 ---
 title: Multiplicity Comparison Chart
 description: Compare algebraic and geometric multiplicity across different matrix types to understand diagonalizability conditions.
-image: /sims/multiplicity-comparison/multiplicity-comparison.png
+image: sims/multiplicity-comparison/multiplicity-comparison.png
 og:image: /sims/multiplicity-comparison/multiplicity-comparison.png
 twitter:image: /sims/multiplicity-comparison/multiplicity-comparison.png
 social:

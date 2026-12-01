@@ -1,7 +1,7 @@
 ---
 title: 2D and 3D Vector Visualization
 description: Interactive visualization of vectors in 2D and 3D coordinate systems with adjustable components, projection lines, and component labels.
-image: /sims/vector-2d-3d-visualizer/vector-2d-3d-visualizer.png
+image: sims/vector-2d-3d-visualizer/vector-2d-3d-visualizer.png
 og:image: /sims/vector-2d-3d-visualizer/vector-2d-3d-visualizer.png
 twitter:image: /sims/vector-2d-3d-visualizer/vector-2d-3d-visualizer.png
 quality_score: 85

@@ -1,7 +1,7 @@
 ---
 title: Transformation Composition Visualizer
 description: Demonstrate that the order of transformations matters by comparing T then S versus S then T side by side.
-image: /sims/transform-composition/transform-composition.png
+image: sims/transform-composition/transform-composition.png
 og:image: /sims/transform-composition/transform-composition.png
 twitter:image: /sims/transform-composition/transform-composition.png
 social:

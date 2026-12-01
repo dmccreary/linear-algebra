@@ -1,7 +1,9 @@
 ---
 title: Numerical Stability Demonstration
 description: Explore how ill-conditioned systems amplify small input errors into large solution changes
-image: /sims/numerical-stability/numerical-stability.png
+image: sims/numerical-stability/numerical-stability.png
+social:
+  cards: false
 ---
 # Numerical Stability Demonstration
 

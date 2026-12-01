@@ -1,7 +1,9 @@
 ---
 title: SLAM Visualizer
 description: Interactive visualization of Simultaneous Localization and Mapping showing pose estimation, landmarks, and loop closure
-image: /sims/slam-visualizer/slam-visualizer.png
+image: sims/slam-visualizer/slam-visualizer.png
+social:
+  cards: false
 quality_score: 90
 ---
 

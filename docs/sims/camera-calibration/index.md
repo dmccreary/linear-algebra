@@ -1,7 +1,9 @@
 ---
 title: Camera Calibration Visualizer
 description: Interactive demonstration of camera calibration, lens distortion, and distortion correction
-image: /sims/camera-calibration/camera-calibration.png
+image: sims/camera-calibration/camera-calibration.png
+social:
+  cards: false
 quality_score: 85
 ---
 

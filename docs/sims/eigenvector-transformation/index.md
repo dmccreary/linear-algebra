@@ -1,7 +1,7 @@
 ---
 title: Eigenvector Transformation Visualization
 description: Interactive visualization demonstrating how eigenvectors maintain their direction under linear transformation while other vectors change direction.
-image: /sims/eigenvector-transformation/eigenvector-transformation.png
+image: sims/eigenvector-transformation/eigenvector-transformation.png
 og:image: /sims/eigenvector-transformation/eigenvector-transformation.png
 twitter:image: /sims/eigenvector-transformation/eigenvector-transformation.png
 social:

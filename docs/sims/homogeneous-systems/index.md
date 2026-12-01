@@ -1,7 +1,9 @@
 ---
 title: Homogeneous System Explorer
 description: Explore homogeneous systems Ax = 0 and visualize their null spaces as subspaces through the origin
-image: /sims/homogeneous-systems/homogeneous-systems.png
+image: sims/homogeneous-systems/homogeneous-systems.png
+social:
+  cards: false
 ---
 # Homogeneous System Explorer
 

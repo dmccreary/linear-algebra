@@ -1,7 +1,7 @@
 ---
 title: 2D Rotation Matrix Visualizer
 description: Interactive visualization of 2D rotation matrices showing the relationship between rotation angle and cos/sin matrix entries.
-image: /sims/2d-rotation/2d-rotation.png
+image: sims/2d-rotation/2d-rotation.png
 og:image: /sims/2d-rotation/2d-rotation.png
 twitter:image: /sims/2d-rotation/2d-rotation.png
 social:

@@ -1,7 +1,9 @@
 ---
 title: Transformer Block Visualizer
 description: Interactive visualization of transformer architecture showing data flow through attention, feedforward networks, residuals, and layer normalization
-image: /sims/transformer-block/transformer-block.png
+image: sims/transformer-block/transformer-block.png
+social:
+  cards: false
 ---
 
 # Transformer Block Visualizer

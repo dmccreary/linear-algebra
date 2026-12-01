@@ -1,7 +1,7 @@
 ---
 title: Geometric Transformations Interactive Gallery
 description: Compare and contrast rotation, scaling, shear, and reflection transformations with interactive controls and live matrix display.
-image: /sims/transform-gallery/transform-gallery.png
+image: sims/transform-gallery/transform-gallery.png
 og:image: /sims/transform-gallery/transform-gallery.png
 twitter:image: /sims/transform-gallery/transform-gallery.png
 social:

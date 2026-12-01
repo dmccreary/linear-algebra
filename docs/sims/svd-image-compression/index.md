@@ -1,7 +1,9 @@
 ---
 title: SVD Image Compression
 description: Interactive demonstration of image compression using truncated SVD, showing the quality-storage tradeoff
-image: /sims/svd-image-compression/svd-image-compression.png
+image: sims/svd-image-compression/svd-image-compression.png
+social:
+  cards: false
 ---
 
 # SVD Image Compression

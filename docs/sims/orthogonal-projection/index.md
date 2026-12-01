@@ -1,7 +1,7 @@
 ---
 title: Orthogonal Projection Interactive Visualizer
 description: Visualize how vectors project onto lines with perpendicular error vectors and live formula display.
-image: /sims/orthogonal-projection/orthogonal-projection.png
+image: sims/orthogonal-projection/orthogonal-projection.png
 og:image: /sims/orthogonal-projection/orthogonal-projection.png
 twitter:image: /sims/orthogonal-projection/orthogonal-projection.png
 social:

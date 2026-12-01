@@ -1,7 +1,7 @@
 ---
 title: Matrix Addition and Scalar Multiplication
 description: Interactive visualization demonstrating element-wise matrix addition and scalar multiplication with step-by-step calculation highlighting.
-image: /sims/matrix-basic-ops/matrix-basic-ops.png
+image: sims/matrix-basic-ops/matrix-basic-ops.png
 og:image: /sims/matrix-basic-ops/matrix-basic-ops.png
 twitter:image: /sims/matrix-basic-ops/matrix-basic-ops.png
 quality_score: 85

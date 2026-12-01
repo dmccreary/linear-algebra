@@ -1,7 +1,9 @@
 ---
 title: Lagrange Multiplier Geometry
 description: Interactive visualization of the geometric interpretation of Lagrange multipliers
-image: /sims/lagrange-multiplier-geometry/lagrange-multiplier-geometry.png
+image: sims/lagrange-multiplier-geometry/lagrange-multiplier-geometry.png
+social:
+  cards: false
 ---
 
 # Lagrange Multiplier Geometry

@@ -1,7 +1,7 @@
 ---
 title: Orthogonal Matrix Transformation
 description: Interactive visualization demonstrating how orthogonal matrices (rotations and reflections) preserve lengths and angles when transforming shapes.
-image: /sims/orthogonal-transform/orthogonal-transform.png
+image: sims/orthogonal-transform/orthogonal-transform.png
 og:image: /sims/orthogonal-transform/orthogonal-transform.png
 twitter:image: /sims/orthogonal-transform/orthogonal-transform.png
 quality_score: 90

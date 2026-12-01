@@ -1,7 +1,9 @@
 ---
 title: SVD Geometric Interpretation
 description: Visualize SVD as a sequence of rotation-scaling-rotation transformations on the unit circle
-image: /sims/svd-geometry/svd-geometry.png
+image: sims/svd-geometry/svd-geometry.png
+social:
+  cards: false
 ---
 
 # SVD Geometric Interpretation

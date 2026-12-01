@@ -1,7 +1,9 @@
 ---
 title: Gram-Schmidt Step-by-Step Visualizer
 description: Detailed step-by-step 3D visualization of Gram-Schmidt orthonormalization showing projection computation, subtraction, and normalization phases
-image: /sims/gram-schmidt-ch8/gram-schmidt-ch8.png
+image: sims/gram-schmidt-ch8/gram-schmidt-ch8.png
+social:
+  cards: false
 ---
 
 # Gram-Schmidt Step-by-Step Visualizer

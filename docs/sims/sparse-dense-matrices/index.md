@@ -1,7 +1,7 @@
 ---
 title: Sparse vs Dense Matrices
 description: Side-by-side comparison of sparse and dense matrices showing structural differences, storage efficiency, and common sparsity patterns.
-image: /sims/sparse-dense-matrices/sparse-dense-matrices.png
+image: sims/sparse-dense-matrices/sparse-dense-matrices.png
 og:image: /sims/sparse-dense-matrices/sparse-dense-matrices.png
 twitter:image: /sims/sparse-dense-matrices/sparse-dense-matrices.png
 quality_score: 85

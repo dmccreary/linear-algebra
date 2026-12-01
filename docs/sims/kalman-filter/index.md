@@ -1,7 +1,9 @@
 ---
 title: Kalman Filter Visualizer
 description: Interactive visualization of the Kalman filter showing prediction, measurement, and state estimation
-image: /sims/kalman-filter/kalman-filter.png
+image: sims/kalman-filter/kalman-filter.png
+social:
+  cards: false
 quality_score: 90
 ---
 

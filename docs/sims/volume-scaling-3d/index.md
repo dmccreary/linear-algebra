@@ -1,7 +1,7 @@
 ---
 title: 3D Volume Scaling Interactive Visualizer
 description: Visualize how 3×3 matrix transformations scale 3D volumes, connecting the determinant to geometric volume change.
-image: /sims/volume-scaling-3d/volume-scaling-3d.png
+image: sims/volume-scaling-3d/volume-scaling-3d.png
 og:image: /sims/volume-scaling-3d/volume-scaling-3d.png
 twitter:image: /sims/volume-scaling-3d/volume-scaling-3d.png
 social:

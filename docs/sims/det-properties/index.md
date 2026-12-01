@@ -1,7 +1,7 @@
 ---
 title: Determinant Properties Explorer
 description: Interactive exploration of how row operations affect determinant values.
-image: /sims/det-properties/det-properties.png
+image: sims/det-properties/det-properties.png
 og:image: /sims/det-properties/det-properties.png
 twitter:image: /sims/det-properties/det-properties.png
 social:

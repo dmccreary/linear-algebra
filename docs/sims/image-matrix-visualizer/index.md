@@ -1,7 +1,9 @@
 ---
 title: Image Matrix Visualizer
 description: Interactive visualization showing how pixel values in a matrix correspond to grayscale image appearance
-image: /sims/image-matrix-visualizer/image-matrix-visualizer.png
+image: sims/image-matrix-visualizer/image-matrix-visualizer.png
+social:
+  cards: false
 quality_score: 90
 ---
 # Image Matrix Visualizer

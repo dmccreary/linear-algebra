@@ -1,7 +1,9 @@
 ---
 title: Gimbal Lock Demonstration
 description: Interactive demonstration of gimbal lock using a physical gimbal mechanism
-image: /sims/gimbal-lock-demo/gimbal-lock-demo.png
+image: sims/gimbal-lock-demo/gimbal-lock-demo.png
+social:
+  cards: false
 quality_score: 88
 ---
 # Gimbal Lock Demonstration

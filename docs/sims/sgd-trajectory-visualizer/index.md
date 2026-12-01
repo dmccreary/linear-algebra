@@ -1,7 +1,9 @@
 ---
 title: SGD Trajectory Visualizer
 description: Interactive visualization showing how batch size affects stochastic gradient descent convergence
-image: /sims/sgd-trajectory-visualizer/sgd-trajectory-visualizer.png
+image: sims/sgd-trajectory-visualizer/sgd-trajectory-visualizer.png
+social:
+  cards: false
 ---
 
 # SGD Trajectory Visualizer

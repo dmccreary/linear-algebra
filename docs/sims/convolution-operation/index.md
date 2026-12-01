@@ -1,7 +1,7 @@
 ---
 title: Convolution Operation
 description: Interactive visualization of the convolution operation showing how kernels slide across images with stride and padding controls.
-image: /sims/convolution-operation/convolution-operation.png
+image: sims/convolution-operation/convolution-operation.png
 og:image: /sims/convolution-operation/convolution-operation.png
 twitter:image: /sims/convolution-operation/convolution-operation.png
 social:

@@ -1,7 +1,9 @@
 ---
 title: Multi-Head Attention Visualizer
 description: Interactive visualization showing how multiple attention heads capture different relationship patterns and combine their outputs
-image: /sims/multi-head-attention/multi-head-attention.png
+image: sims/multi-head-attention/multi-head-attention.png
+social:
+  cards: false
 ---
 
 # Multi-Head Attention Visualizer

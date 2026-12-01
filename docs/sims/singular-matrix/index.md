@@ -1,7 +1,7 @@
 ---
 title: Singular vs Non-Singular Matrix Visualizer
 description: Visualize the geometric difference between singular and non-singular matrices through transformation animation.
-image: /sims/singular-matrix/singular-matrix.png
+image: sims/singular-matrix/singular-matrix.png
 og:image: /sims/singular-matrix/singular-matrix.png
 twitter:image: /sims/singular-matrix/singular-matrix.png
 social:

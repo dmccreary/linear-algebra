@@ -1,7 +1,9 @@
 ---
 title: Camera Model Visualizer
 description: Interactive demonstration of how camera parameters affect 3D-to-2D projection
-image: /sims/camera-model-visualizer/camera-model-visualizer.png
+image: sims/camera-model-visualizer/camera-model-visualizer.png
+social:
+  cards: false
 quality_score: 90
 ---
 # Camera Model Visualizer

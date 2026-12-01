@@ -1,7 +1,9 @@
 ---
 title: KKT Conditions Visualizer
 description: Interactive visualization of Karush-Kuhn-Tucker conditions for inequality-constrained optimization
-image: /sims/kkt-conditions-visualizer/kkt-conditions-visualizer.png
+image: sims/kkt-conditions-visualizer/kkt-conditions-visualizer.png
+social:
+  cards: false
 ---
 
 # KKT Conditions Visualizer

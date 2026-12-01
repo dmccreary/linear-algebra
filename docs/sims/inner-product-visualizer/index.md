@@ -1,7 +1,7 @@
 ---
 title: Inner Product Space Visualizer
 description: Interactive visualization showing how different inner products define different notions of length and angle, including standard dot product and weighted inner products.
-image: /sims/inner-product-visualizer/inner-product-visualizer.png
+image: sims/inner-product-visualizer/inner-product-visualizer.png
 og:image: /sims/inner-product-visualizer/inner-product-visualizer.png
 twitter:image: /sims/inner-product-visualizer/inner-product-visualizer.png
 quality_score: 85

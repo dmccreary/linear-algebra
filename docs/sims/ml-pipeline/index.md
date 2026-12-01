@@ -1,7 +1,7 @@
 ---
 title: Machine Learning Pipeline Workflow
 description: Interactive flowchart showing the complete ML pipeline from raw data to trained model with code examples.
-image: /sims/ml-pipeline/ml-pipeline.png
+image: sims/ml-pipeline/ml-pipeline.png
 og:image: /sims/ml-pipeline/ml-pipeline.png
 twitter:image: /sims/ml-pipeline/ml-pipeline.png
 social:

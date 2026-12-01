@@ -1,7 +1,7 @@
 ---
 title: Spectral Theorem Demonstration
 description: Interactive demonstration of the spectral theorem showing how symmetric matrices decompose into orthogonal eigenvectors and real eigenvalues.
-image: /sims/spectral-theorem/spectral-theorem.png
+image: sims/spectral-theorem/spectral-theorem.png
 og:image: /sims/spectral-theorem/spectral-theorem.png
 twitter:image: /sims/spectral-theorem/spectral-theorem.png
 social:

@@ -1,7 +1,9 @@
 ---
 title: System of Equations Geometry
 description: Interactive visualization showing how systems of linear equations correspond to geometric intersections of lines
-image: /sims/system-geometry/system-geometry.png
+image: sims/system-geometry/system-geometry.png
+social:
+  cards: false
 ---
 # System of Equations Geometry
 

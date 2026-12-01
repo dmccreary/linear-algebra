@@ -1,7 +1,7 @@
 ---
 title: Eigenvalue Applications Map
 description: Interactive hub-and-spoke infographic showing how eigenanalysis concepts connect to real-world applications in machine learning, AI, and science.
-image: /sims/eigenvalue-applications/eigenvalue-applications.png
+image: sims/eigenvalue-applications/eigenvalue-applications.png
 og:image: /sims/eigenvalue-applications/eigenvalue-applications.png
 twitter:image: /sims/eigenvalue-applications/eigenvalue-applications.png
 social:

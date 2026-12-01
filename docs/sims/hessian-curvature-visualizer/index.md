@@ -1,7 +1,9 @@
 ---
 title: Hessian and Curvature Visualizer
 description: 3D visualization connecting Hessian eigenvalues to geometric curvature of functions
-image: /sims/hessian-curvature-visualizer/hessian-curvature-visualizer.png
+image: sims/hessian-curvature-visualizer/hessian-curvature-visualizer.png
+social:
+  cards: false
 ---
 
 # Hessian and Curvature Visualizer

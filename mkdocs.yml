@@ -6,6 +6,8 @@ site_author: Dan McCreary
 
 exclude_docs: |
   old-sections/
+  **/TODO.md
+  **/TODO.txt
 
 nav:
   - Home: index.md
@@ -194,6 +196,8 @@ nav:
     - Course Description Assessment: learning-graph/course-description-assessment.md
     - Concept List: learning-graph/concept-list.md
     - Quality Metrics: learning-graph/quality-metrics.md
+    - Book Metrics: learning-graph/book-metrics.md
+    - Chapter Metrics: learning-graph/chapter-metrics.md
     - Concept Taxonomy: learning-graph/concept-taxonomy.md
     - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
     - Glossary Quality Report: learning-graph/glossary-quality-report.md
@@ -214,6 +218,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   logo: img/logo.png
   favicon: img/favicon.ico
   palette:
@@ -234,7 +240,6 @@ theme:
 plugins:
   - search
   - social
-  - social_override
 
 markdown_extensions:
   - md_in_html
@@ -255,9 +260,8 @@ extra_javascript:
   - js/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
-watch:
-  - docs
-  - mkdocs.yml
+hooks:
+  - hooks/mkdocs_serve_warning.py
 
 extra:
   schema: https://dmccreary.github.io/intelligent-textbooks/ns/textbook/v1

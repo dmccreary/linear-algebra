@@ -1,7 +1,7 @@
 ---
 title: Vector Space Examples Gallery
 description: Interactive gallery showing diverse examples of vector spaces including R2, R3, polynomials, continuous functions, matrices, and null spaces.
-image: /sims/vector-space-gallery/vector-space-gallery.png
+image: sims/vector-space-gallery/vector-space-gallery.png
 og:image: /sims/vector-space-gallery/vector-space-gallery.png
 twitter:image: /sims/vector-space-gallery/vector-space-gallery.png
 social:

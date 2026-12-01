@@ -1,7 +1,7 @@
 ---
 title: Vector Operations Playground
 description: Interactive visualization of vector addition, subtraction, and scalar multiplication with draggable vectors and geometric constructions.
-image: /sims/vector-operations-playground/vector-operations-playground.png
+image: sims/vector-operations-playground/vector-operations-playground.png
 og:image: /sims/vector-operations-playground/vector-operations-playground.png
 twitter:image: /sims/vector-operations-playground/vector-operations-playground.png
 quality_score: 85

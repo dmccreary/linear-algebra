@@ -1,7 +1,9 @@
 ---
 title: Embedding Space Visualizer
 description: Interactive visualization of word embeddings showing how words are positioned in 2D space with semantic clusters
-image: /sims/embedding-space-visualizer/embedding-space-visualizer.png
+image: sims/embedding-space-visualizer/embedding-space-visualizer.png
+social:
+  cards: false
 ---
 
 # Embedding Space Visualizer

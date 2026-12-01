@@ -1,7 +1,7 @@
 ---
 title: Linear Transformation Fundamentals Visualizer
 description: Interactive visualization showing how linear transformations preserve grid structure and are determined by where basis vectors map.
-image: /sims/linear-transform-basics/linear-transform-basics.png
+image: sims/linear-transform-basics/linear-transform-basics.png
 og:image: /sims/linear-transform-basics/linear-transform-basics.png
 twitter:image: /sims/linear-transform-basics/linear-transform-basics.png
 social:

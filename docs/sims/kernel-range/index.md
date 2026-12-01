@@ -1,7 +1,7 @@
 ---
 title: Kernel and Range Interactive Visualizer
 description: Visualize the kernel (null space) and range (column space) of linear transformations, demonstrating the rank-nullity theorem.
-image: /sims/kernel-range/kernel-range.png
+image: sims/kernel-range/kernel-range.png
 og:image: /sims/kernel-range/kernel-range.png
 twitter:image: /sims/kernel-range/kernel-range.png
 social:

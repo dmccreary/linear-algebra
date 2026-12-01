@@ -1,7 +1,9 @@
 ---
 title: Fourier Transform Visualizer
 description: Interactive visualization of 2D Fourier transform showing spatial to frequency domain conversion
-image: /sims/fourier-transform-visualizer/fourier-transform-visualizer.png
+image: sims/fourier-transform-visualizer/fourier-transform-visualizer.png
+social:
+  cards: false
 quality_score: 90
 ---
 # Fourier Transform Visualizer

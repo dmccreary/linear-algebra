@@ -1,7 +1,9 @@
 ---
 title: Latent Space Interpolation Visualizer
 description: Interactive visualization of latent space interpolation showing smooth transitions between generated samples using linear and spherical methods
-image: /sims/latent-space-interpolation/latent-space-interpolation.png
+image: sims/latent-space-interpolation/latent-space-interpolation.png
+social:
+  cards: false
 ---
 
 # Latent Space Interpolation Visualizer

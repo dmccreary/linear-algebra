@@ -1,7 +1,7 @@
 ---
 title: Covariance and Correlation Matrix Visualizer
 description: Interactive exploration of how covariance and correlation capture relationships between features through scatter plots and heatmaps.
-image: /sims/covariance-correlation/covariance-correlation.png
+image: sims/covariance-correlation/covariance-correlation.png
 og:image: /sims/covariance-correlation/covariance-correlation.png
 twitter:image: /sims/covariance-correlation/covariance-correlation.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Perceptron Decision Boundary
 description: Interactive visualization showing how perceptron weights and bias define a linear decision boundary for binary classification.
-image: /sims/perceptron-decision-boundary/perceptron-decision-boundary.png
+image: sims/perceptron-decision-boundary/perceptron-decision-boundary.png
 og:image: /sims/perceptron-decision-boundary/perceptron-decision-boundary.png
 twitter:image: /sims/perceptron-decision-boundary/perceptron-decision-boundary.png
 social:
